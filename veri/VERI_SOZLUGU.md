@@ -1,9 +1,9 @@
 # Veri Sözlüğü (`ipo_dataset.csv`)
 
-- **Kapsam:** 04.01.2023 – 17.09.2026 tarihleri arasında Borsa İstanbul'da (BIST) ilk kez işlem gören tamamlanmış pay halka arzları (**N = 143**).
+- **Kapsam:** 04.01.2023 – 17.09.2026 tarihleri arasında Borsa İstanbul'da (BIST) ilk kez işlem gören tamamlanmış pay halka arzları (**N = 140**).
 - **Modelleme Örneklemi (`model_orneklemi = 1`):** Yatırım ortaklıkları (17 GYO, 1 GSYO; toplam 18 ihraççı) hariç tutulduktan sonra kalan **n = 125** halka arz.
 - **Veri Sızıntısı İlkesi:** Modellemeye giren 16 bağımsız değişkenin tamamı ilk işlem gününden (`ilk_islem_tarihi`) önce kesinleşen bilgilerden türetilmiştir. Listeleme sonrası oluşan alanlar (`bist_endeksler`, `katilim_endeksine_uygun`, `tavan_serisi`) model matrisine alınmamıştır.
-- **Kaynak Katmanı ve Sınırlılık:** Halka arz işlem verileri ArzTakip (KAP ve BIST duyuruları derlemesi) üzerinden toplanmış, fiyat ve arz büyüklüğü Borsa.Doviz ile çapraz doğrulanmış (143 ihraççıda %2 üzeri sapma sayısı = 0), seçili hisseler Yahoo Finance ile kontrol edilmiştir. Piyasa değişkenleri doğrudan Yahoo Finance (`XU100.IS`, `USDTRY=X`) ve TCMB (`tcmb.gov.tr`, 1 hafta vadeli repo faizi) kaynaklarından alınmıştır. `sermaye_artirimi_payi`, `ortak_satisi_payi` ve `asiri_talep_orani` yapısal kaynaklarda yer almadığından uydurulmamış, eksik (`NaN`) bırakılmıştır.
+- **Kaynak Katmanı ve Sınırlılık:** Halka arz işlem verileri ArzTakip (KAP ve BIST duyuruları derlemesi) üzerinden toplanmış, fiyat ve arz büyüklüğü Borsa.Doviz ile çapraz doğrulanmış (140 ihraççıda %2 üzeri sapma sayısı = 0), seçili hisseler Yahoo Finance ile kontrol edilmiştir. Piyasa değişkenleri doğrudan Yahoo Finance (`XU100.IS`, `USDTRY=X`) ve TCMB (`tcmb.gov.tr`, 1 hafta vadeli repo faizi) kaynaklarından alınmıştır. `sermaye_artirimi_payi`, `ortak_satisi_payi` ve `asiri_talep_orani` yapısal kaynaklarda yer almadığından uydurulmamış, eksik (`NaN`) bırakılmıştır.
 
 ## Sütun Tanımları
 
