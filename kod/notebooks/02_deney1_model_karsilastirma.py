@@ -1,5 +1,5 @@
 # %% [markdown]
-# # 02 — Deney 1: algoritmaların karşılaştırmalı başarımı (AŞ1)
+# # 02 — Deney 1: algoritmaların karşılaştırmalı başarımı (AS1)
 # Tablo 4.2, 4.6, 4.7, 4.8, 4.9 ve tüm model çiftleri için DM/Wilcoxon testleri.
 
 # %%
