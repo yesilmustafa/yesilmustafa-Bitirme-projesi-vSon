@@ -1,4 +1,4 @@
-"""Deney 3 (AŞ3): BETAE, QUICK, SSAAT için SHAP–LIME tutarlılığı (Tablo 4.19)."""
+"""Deney 3 (AS3): BETAE, QUICK, SSAAT için SHAP–LIME tutarlılığı (Tablo 4.19)."""
 import numpy as np
 import pandas as pd
 
