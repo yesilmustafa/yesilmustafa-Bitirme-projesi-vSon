@@ -1,4 +1,4 @@
-"""Deney 1 (AŞ1): naif temeller, OLS/lojistik regresyon ve ML algoritmalarının
+"""Deney 1 (AS1): naif temeller, OLS/lojistik regresyon ve ML algoritmalarının
 aynı zaman sıralı katlar ve test kümesi üzerinde karşılaştırılması (Bölüm 4.1)."""
 import numpy as np
 import pandas as pd
