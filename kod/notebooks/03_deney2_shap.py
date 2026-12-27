@@ -1,5 +1,5 @@
 # %% [markdown]
-# # 03 — Deney 2: SHAP ile değişken önem sıralaması (AŞ2)
+# # 03 — Deney 2: SHAP ile değişken önem sıralaması (AS2)
 # Tablo 4.18 ve Şekil 4.2. Deney 1 yeniden çalıştırılır (yaklaşık 3 dakika).
 
 # %%
