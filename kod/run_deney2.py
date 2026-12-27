@@ -1,4 +1,4 @@
-"""Deney 2 (AŞ2): seçilen RF modelinde TreeSHAP küresel önem (Tablo 4.18, Şekil 4.2)."""
+"""Deney 2 (AS2): seçilen RF modelinde TreeSHAP küresel önem (Tablo 4.18, Şekil 4.2)."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
