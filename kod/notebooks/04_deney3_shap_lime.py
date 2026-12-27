@@ -1,5 +1,5 @@
 # %% [markdown]
-# # 04 — Deney 3: SHAP ve LIME tutarlılığı (AŞ3)
+# # 04 — Deney 3: SHAP ve LIME tutarlılığı (AS3)
 # Tablo 4.19: BETAE, QUICK ve SSAAT. Deney 1 yeniden çalıştırılır (yaklaşık 3 dakika).
 
 # %%
